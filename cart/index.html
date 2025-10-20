@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es" data-meta-language="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinchin | Revisa tu carrito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="icon" type="image/png" href="/assets/images/chinchin-logo.png">
+</head>
+<body data-theme="light" data-page="cart">
+    <header class="top-bar animate-slide delay-1">
+        <div class="brand">
+            <img src="../assets/images/chinchin-logo.png" alt="Chinchin logo">
+            <span>Chinchin</span>
+            
+        </div>
+        <nav class="main-nav animate-fade delay-2">
+            <a data-nav="home" href="../index.html#inicio">Inicio</a>
+            <a data-nav="about" href="../index.html#sobre">Sobre nosotros</a>
+            <a data-nav="products" href="../index.html#productos">Productos</a>
+            <a data-nav="portfolio" href="../index.html#portafolio">Portafolio</a>
+            <a class="nav-cart is-active" data-nav="cart" href="../cart/">
+                <span>Carrito</span>
+                (<span data-cart-count>0</span>)
+            </a>
+        </nav>
+        
+    </header>
+
+        <section class="cart-panel animate-fade delay-2">
+            <div class="section-header">
+                <h2>Carrito de compra</h2>
+                <button class="cart-clear animate-click" type="button">Vaciar carrito</button>
+            </div>
+            <div class="cart-content">
+                <ul class="cart-items" aria-live="polite"></ul>
+                <div class="cart-summary">
+                    <p class="cart-empty">Todavia no has agregado nada. Vuelve al catalogo y suma tus favoritos.</p>
+                    <p class="cart-total">Total: $<span data-cart-total>0.00</span></p>
+                    <form class="cart-form">
+                        <label>
+                            Correo
+                            <input type="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                        </label>
+                        <button type="submit" class="btn btn-dark cart-pay animate-click">Simular pago</button>
+                    </form>
+                    <p class="cart-message" role="status" aria-live="assertive"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <main class="cart-page">
+                <section class="cart-hero animate-rise">
+            <div class="cart-hero-content">
+                <h1>Tu seleccion esta lista</h1>
+                <p>Revisa pedidos, ajusta cantidades y confirma cuando quieras. El pago aqui es solo una simulacion para ensayar el flujo.</p>
+                <a class="btn btn-light animate-click" href="../index.html#productos">Seguir descubriendo</a>
+            </div>
+            <div class="highlight-image animate-pop delay-2">
+                <img src="../assets/images/chinchin-logo.png" alt="">
+            </div>
+        </section>
+
+    <footer class="site-footer animate-fade delay-2">
+        <div class="footer-brand">
+            <img src="assets/images/chinchin-logo.png" alt="Chinchin logo">
+            <p>Chinchin celebra la cultura liquida sin perder el toque humano. Ajusta cada detalle y hagamoslo tuyo.</p>
+        </div>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h5>Inicio rapido</h5>
+                <a data-nav="about" href="../index.html#sobre">Sobre nosotros</a>
+                <a data-nav="portfolio" href="../index.html#portafolio">Eventos</a>
+                <a href="#">Trabaja con nosotros</a>
+            </div>
+            <div class="footer-col">
+                <h5>Ayuda</h5>
+                <a href="#">Soporte</a>
+                <a href="#">Pedidos</a>
+                <a href="#">Politica de devoluciones</a>
+            </div>
+            <div class="footer-col">
+                <h5>Recursos</h5>
+                <a href="#">Guia de maridaje</a>
+                <a href="#">Blog de mixologia</a>
+                <a href="#">Descargas</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Chinchin. Sitio generado para que lo adaptes a tu marca.</p>
+            <div class="social">
+                <a class="social-link" href="https://www.instagram.com/chin.chingroup?igsh=MWxybHdzdTh2cjVraw==" target="_blank" rel="noreferrer">IG</a>
+                <a class="social-link" href="https://x.com" target="_blank" rel="noreferrer">X</a>
+                <a class="social-link" href="https://www.tiktok.com/@jueguqtz3sc?_t=ZS-90i8rDaWIK7&_r=1" target="_blank" rel="noreferrer">TT</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-toast" role="status" aria-live="assertive"></div>
+    <script src="../assets/js/main.js"></script>
+    <script>
+        function googleTranslateElementInit() {
+            if (typeof google === "undefined" || !google.translate) {
+                return;
+            }
+            new google.translate.TranslateElement({
+                pageLanguage: "es",
+                includedLanguages: "en,es",
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, "google_translate_element");
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinchin | Carta curada para brindar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/png" href="/assets/images/chinchin-logo.png">
+</head>
+<body data-theme="light" data-page="home">
+    <header class="top-bar animate-slide delay-1">
+        <div class="brand">
+            <img src="assets/images/chinchin-logo.png" alt="Chinchin logo">
+            <span>Chinchin</span>
+        </div>
+        <nav class="main-nav animate-fade delay-2">
+            <a data-nav="home" href="#inicio">Inicio</a>
+            <a data-nav="about" href="#sobre">Sobre nosotros</a>
+            <a data-nav="products" href="#productos">Productos</a>
+            <a data-nav="portfolio" href="#portafolio">Portafolio</a>
+            <a class="nav-cart animate-click" data-nav="cart" href="cart/">Carrito (<span data-cart-count>0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero animate-rise" id="inicio">
+            <div class="hero-content">
+                <h1>Brindis con alma y código</h1>
+                <p>Nos gusta mezclar arte, destilados y frames brillantes. Cada botella nace con una historia, una playlist ilustrada y una guía para que la disfrutes a tu ritmo.</p>
+                <div class="hero-badges">
+                    <span class="hero-badge">Batch limitado</span>
+                    <span class="hero-badge delay-2">Catas ilustradas</span>
+                    <span class="hero-badge delay-3">Playlist incluida</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn btn-light animate-click" data-nav="products" href="#productos">Descubrir bebidas</a>
+                </div>
+            </div>
+            <div class="hero-art animate-pop delay-2">
+                <img src="assets/images/chinchin-logo.png" alt="Ilustración anime de un brindis brillante">
+            </div>
+        </section>
+
+        <section id="sobre" class="about animate-slide delay-1">
+            <div class="about-image animate-rise delay-2">
+                <img src="assets/images/chinchin-logo.png" alt="Equipo creativo celebrando">
+            </div>
+            <div class="about-content">
+                <h2>¿Quién está detrás?</h2>
+                <p>ChinChin Group Development.</p>
+                <a class="btn btn-dark animate-click" data-nav="products" href="#productos">Quiero probar algo nuevo</a>
+            </div>
+        </section>
+
+        <section id="productos" class="best-sellers animate-rise delay-2">
+            <div class="section-header">
+                <h2>Selección de temporada</h2>
+                <a data-nav="portfolio" href="#portafolio">Ver equipo completo</a>
+            </div>
+            <div class="product-grid-wrapper">
+                <div class="product-grid" data-draggable="true">
+                    <article class="product-card animate-pop delay-1">
+                        <div class="product-art">
+                            <img src="assets/images/buchanans.jpeg" alt="">
+                        </div>
+                        <div class="product-body">
+                            <span class="product-tag">Batch 001</span>
+                            <h3>Buchanan's Deluxe</h3>
+                            <p class="rating">Buchanan's 12 Años. Historia y Calidad.</p>
+                            <a></a>
+                            <a></a>
+                            <p class="price">$176.900</p>
+                            <button class="btn btn-light product-add animate-click" data-name="Buchanan's Deluxe" data-price="176.900">Sumar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="product-card animate-pop delay-2">
+                        <div class="product-art">
+                            <img src="assets/images/bacardi.jpeg" alt="">
+                        </div>
+                        <div class="product-body">
+                            <span class="product-tag">Batch 002</span>
+                            <h3>Bacardi Superior</h3>
+                            <a></a>
+                            <a></a>
+                            <a></a>
+                            <p class="rating">Ron Blanco, ligero, suave y aromatico.</p>
+                            <a></a>
+                            <a></a>
+                            <p class="price">$67.900</p>
+                            <button class="btn btn-light product-add animate-click" data-name="Bacardi Superior" data-price="67.900">Sumar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="product-card animate-pop delay-3">
+                        <div class="product-art">
+                            <img src="assets/images/ron.jpeg" alt="">
+                        </div>
+                        <div class="product-body">
+                            <span class="product-tag">Batch 003</span>
+                            <h3>Ron Viejo de Caldas Esencial</h3>
+                            <p class="rating">Miel dorada, madera tostada y un suspiro de montaña húmeda.</p>
+                            <p class="price">$42.900</p>
+                            <button class="btn btn-light product-add animate-click" data-name="Ron Viejo de Caldas Esencial" data-price="42.900">Sumar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="product-card animate-pop delay-4">
+                        <div class="product-art">
+                            <img src="assets/images/agua.jpeg" alt="">
+                        </div>
+                        <div class="product-body">
+                            <span class="product-tag">Batch 004</span>
+                            <h3>Aguardiente Origen del Valle</h3>
+                            <p class="rating">Hierbas frescas, anís silvestre y un destello de niebla andina.</p>
+                            <p class="price">$48.900</p>
+                            <button class="btn btn-light product-add animate-click" data-name="Aguardiente Origen del Valle" data-price="48.900">Sumar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="product-card animate-pop delay-5">
+                        <div class="product-art">
+                            <img src="assets/images/electrolit.jpeg" alt="">
+                        </div>
+                        <div class="product-body">
+                            <span class="product-tag">Batch 005</span>
+                            <h3>Electrolit</h3>
+                            <a></a>
+                            <a></a>
+                            <a></a>
+                            <p class="rating">Cítricos vivos, frescura líquida y un golpe de energía pura.</p>
+                            <p class="price">$9.500</p>
+                            <button class="btn btn-light product-add animate-click" data-name="Electrolit" data-price="9.500">Sumar al carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="portfolio animate-fade delay-2">
+            <div class="section-header">
+                <h2>Quiénes sostienen los brindis</h2>
+                <a href="#newsletter">Sumarte a la lista</a>
+            </div>
+            <div class="portfolio-grid">
+                <article class="portfolio-card animate-rise delay-1">
+                    <div class="portfolio-illustration">
+                        <img src="assets/images/Diego.jpeg" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Diego Alejandro</h4>
+                        <p class="portfolio-role">Área Comercial y Marketing</p>
+                        <p>Diego es especialista en estrategias digitales, encargado de posicionar la marca Chin Chin en el mercado mediante campañas en redes sociales, promoción de productos y alianzas estratégicas para incrementar las ventas.
+</p>
+                        <a class="btn btn-light animate-click" href="diegoalejandro/">Ver perfil completo</a>
+                    </div>
+                </article>
+                <article class="portfolio-card animate-rise delay-2">
+                    <div class="portfolio-illustration">
+                        <img src="assets/images/David.jpeg" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Jose David</h4>
+                        <p class="portfolio-role">Director General / CEO</p>
+                        <p>Jose David es responsable de la dirección general de Chin Chin. Encargado de coordinar todas las áreas de la empresa, definir las estrategias de crecimiento y asegurar que el proyecto cumpla con sus metas a corto y largo plazo.
+</p>
+                        <a class="btn btn-light animate-click" href="josedavid/">Ver perfil completo</a>
+                    </div>
+                </article>
+                <article class="portfolio-card animate-rise delay-3">
+                    <div class="portfolio-illustration">
+                        <img src="assets/images/Alejandra.jpeg" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Valery Alejandra</h4>
+                        <p class="portfolio-role">Área de Servicio al Cliente, Legal y Cumplimiento</p>
+                        <p>Alejandra es encargada de la atención al cliente, brindando un servicio cercano y confiable. Asimismo, supervisa el cumplimiento de los requisitos legales relacionados con la comercialización de licores y la protección de la marca.
+</p>
+                        <a class="btn btn-light animate-click" href="valery/">Ver perfil completo</a>
+                    </div>
+                </article>
+                <article class="portfolio-card animate-rise delay-4">
+                    <div class="portfolio-illustration">
+                        <img src="assets/images/Julian.jpeg" alt="">
+                    </div>
+                    <div class="portfolio-content">
+                        <h4>Julian David</h4>
+                        <p class="portfolio-role">Área de Operaciones y Logística</p>
+                        <a></a>
+                        <a></a>
+                        <p>Julian Tiene experiencia en la gestión de distribución y procesos operativos. Su labor consiste en organizar los pedidos, controlar el inventario y garantizar que las entregas a domicilio sean rápidas y eficientes.
+</p>
+<a></a>
+<a></a>
+                        <a class="btn btn-light animate-click" href="julian/">Ver perfil completo</a>
+                    </div>
+                </article>
+            </div>
+            
+        </section>
+        
+        <section id="newsletter" class="newsletter animate-pop delay-3">
+            <div class="newsletter-content">
+                <h3>Recibe las playlists y las promos antes que a nadie</h3>
+                <p>Una vez a la semana compartimos recetas, samples de etiquetas nuevas y una playlist para que armes tu propio ritual.</p>
+                <form>
+                    <input type="email" placeholder="Tu correo para recibir buena data">
+                    <button type="submit" class="btn btn-light animate-click">Me apunto</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer animate-fade delay-2">
+        <div class="footer-brand">
+            <img src="assets/images/chinchin-logo.png" alt="Chinchin logo">
+            <p>Chinchin nació de codear de madrugada y catar entre amistades.
+                Usa el sitio como quieras, solo cuéntame qué brindis armamos juntos.</p>
+        </div>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h5>Inicio rápido</h5>
+                <a href="#sobre">Sobre la casa</a>
+                <a href="#portafolio">Eventos privados</a>
+                <a href="mailto:hola@chinchin.club">Escríbeme</a>
+            </div>
+            <div class="footer-col">
+                <h5>Ayuda</h5>
+                <a href="#">Preguntas frecuentes</a>
+                <a href="#">Seguimiento de pedidos</a>
+                <a href="#">Cambios y devoluciones</a>
+            </div>
+            <div class="footer-col">
+                <h5>Recursos</h5>
+                <a href="#">Guía de maridajes</a>
+                <a href="#">Blog y playlists</a>
+                <a href="#">Descargas útiles</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Chinchin. Esta bitácora seguirá cambiando con cada brindis.</p>
+            <div class="social">
+                <a class="social-link" href="https://www.instagram.com/chin.chingroup?igsh=MWxybHdzdTh2cjVraw==" target="_blank" rel="noreferrer">IG</a>
+                <a class="social-link" href="https://x.com" target="_blank" rel="noreferrer">X</a>
+                <a class="social-link" href="https://www.tiktok.com/@jueguqtz3sc?_t=ZS-90i8rDaWIK7&_r=1" target="_blank" rel="noreferrer">TT</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-toast" role="status" aria-live="assertive"></div>
+    <script src="assets/js/main.js"></script>
+    <script>
+        function googleTranslateElementInit() {
+            if (typeof google === "undefined" || !google.translate) {
+                return;
+            }
+            new google.translate.TranslateElement({
+                pageLanguage: "es",
+                includedLanguages: "en,es",
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, "google_translate_element");
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
